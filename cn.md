@@ -12,7 +12,7 @@ title: 蔡汉霖的个人主页
 
 <br>我目前在剑桥大学工程系攻读博士学位，师从**Ozgur B. Akan**院士与**Jon Crowcroft**院士。我的研究兴趣主要在于：分布式机器学习，AI系统优化，以及卫星网络和太空数据中心。
 
-<br>我是[剑桥大学人工智能研究协会（SU官方注册协会）](https://ai4wellbeing.github.io/)的创办主席。本协会的宗旨是：“让人工智能更可靠、平等、普惠地造福社会，促进以人为本的人工智能发展”。2026-2027年期间，我兼任[剑桥大学华人赛艇协会](https://www.cambridgesu.co.uk/organisation/23438/)副主席，[华为英国校园大使](https://huaweiuk.teamtailor.com/)。我是英国最大的国家超算中心[Zenith AI Supercomputer](https://www.csd3.cam.ac.uk/zenith-launch)的早期测试团队成员之一。
+<br>我是[剑桥大学人工智能研究协会（SU官方注册协会）](https://ai4wellbeing.github.io/)的现任主席。协会的宗旨是：“让人工智能更可靠、平等、普惠地造福社会，促进以人为本的人工智能发展”。2026-2027年期间，我担任[剑桥大学华人赛艇协会](https://www.cambridgesu.co.uk/organisation/23438/)副主席，[华为英国校园大使](https://huaweiuk.teamtailor.com/)。我是英国最大的国家超算中心[Zenith AI Supercomputer](https://www.csd3.cam.ac.uk/zenith-launch)的早期测试团队成员之一。
 
 <br>2025年10月起，我在剑桥大学攻读博士学位。我的研究获得剑桥信托基金、中国国家留学基金，以及剑桥沃夫森学院的联合资助。我预计将于2028年12月博士毕业，并计划尽早回国寻找教职或工业界的机会。如您有招聘需求或是相关信息，感谢您随时与我取得联系（微信：**lancecai2002**，烦请备注来意，谢谢您）。
 
