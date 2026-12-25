@@ -8,13 +8,13 @@ title: Blogs
 
 ### 2026
 
-- 24岁
-- [我在剑桥创办了一个很特别的AI协会......](/blogs/ai-for-wellbeing/)<br>
+- 24岁，找到一群人，让事情发生
+- [我在剑桥创办了一个很特别的AI协会](/blogs/ai-for-wellbeing/)<br>
 
 ### 2025
 
 - [23岁，我学会闭上眼去感受幸福](/blogs/23yrs)<br>
-- [🔥 CSC国家公派博士申请指南（更新中）](/blogs/25csc)<br>
+- [CSC国家公派博士申请指南](/blogs/25csc)<br>
 - [25Fall，全球博士项目混合申请记录](/blogs/25fall/)<br>
 
 ### 2024
@@ -27,7 +27,7 @@ title: Blogs
 
 - [21岁，何妨吟啸且徐行](/blogs/21yrs)<br>
 - [本科生数学建模竞赛指南](/blogs/team2023)<br>
-- [🔥 极简风Jekyll个人网站搭建指南](/blogs/web)<br>
+- [极简风Jekyll个人网站搭建指南](/blogs/web)<br>
 - [海外暑研申请指南](/blogs/summer-res)<br>
 
 ### 2022
