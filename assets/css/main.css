@@ -186,8 +186,15 @@ svg:not(:root){overflow:hidden;}
 .third:after{clear:both;}
 .third img{display:inline;float:left;width:33.333333333333336%;}
 .third figcaption{display:inline;float:left;width:100%;}
-/* 首页与中文页的个人肖像：顶边对齐第一行文字，手机上不小于 100px */
-img.floatpic{float:right;width:22%;min-width:100px;margin:1.35em 0 0.5em 1.8em;}
+/* 导航项不在词中间换行 */
+nav[role="navigation"] a,.navigation-wrapper a{white-space:nowrap;}
+/* 首页与中文页的个人肖像：顶边对齐第一行文字，小圆角加柔和阴影 */
+img.floatpic{float:right;width:28%;min-width:120px;margin:1.35em 0 1em 2em;border-radius:10px;box-shadow:0 6px 20px rgba(0,0,0,0.16);}
+@media only screen and (max-width:47.99em){img.floatpic{margin-left:1.2em;}}
+/* 有肖像的页面：宽屏两端对齐并允许断词，窄屏英文保持左对齐，中文始终两端对齐 */
+p:has(> img.floatpic) ~ p,p:has(> img.floatpic) ~ ul li{text-wrap:pretty;}
+@media only screen and (min-width:62em){p:has(> img.floatpic) ~ p,p:has(> img.floatpic) ~ ul li{text-align:justify;text-wrap:wrap;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:9 4 4;}}
+:lang(zh-CN) p:has(> img.floatpic) ~ p{text-align:justify;text-wrap:wrap;}
 .btn{display:inline-block;*display:inline;*zoom:1;padding:12px 24px;margin-bottom:2em;line-height:1;text-align:center;text-transform:uppercase;vertical-align:middle;border:4px double #333332;-webkit-border-radius:50px;-moz-border-radius:50px;border-radius:50px;cursor:pointer;*margin-left:.3em;-webkit-transition:0.4s linear;-moz-transition:0.4s linear;-ms-transition:0.4s linear;-o-transition:0.4s linear;transition:0.4s linear;}.btn:visited{border:4px double #4e4e4e;}
 .btn:hover{border:4px double #1a1a1a;}
 .btn:first-child{*margin-left:0;}
