@@ -11,7 +11,7 @@ title: Publications
 *The individuals listed below have profoundly shaped my research and personal development. Their invaluable contributions and guidance have greatly enriched all the work presented here.*
 
 - **Edge AI:** [Falko Dressler (TU Berlin)](https://www.tkn.tu-berlin.de/team/dressler/), [Wei Ni (UNSW)](https://scholar.google.com/citations?user=GMS201gAAAAJ&hl=en), [Kai Li (CMU)](https://sites.google.com/site/lukasunsw/), [Yichen Li (HUST)](https://yichenli-hust.github.io/)
-- **Satellite Inteligence:** [Ozgur B. Akan (Cam)](https://oba.eco/), [Haofan Dong (Cam)](https://scholar.google.com/citations?user=tuhdAK0AAAAJ&hl=zh-CN), [Houtianfu Wang (Cam)](https://ioe.eng.cam.ac.uk/staff/houtianfu-wang)
+- **Satellite Intelligence:** [Ozgur B. Akan (Cam)](https://oba.eco/), [Haofan Dong (Cam)](https://scholar.google.com/citations?user=tuhdAK0AAAAJ&hl=zh-CN), [Houtianfu Wang (Cam)](https://ioe.eng.cam.ac.uk/staff/houtianfu-wang)
 - **Mobile Networks:** [Jon Crowcroft (Cam)](https://www.cl.cam.ac.uk/~jac22/), [Junfei Zhan (UPenn)](https://junfei-z.github.io/), [Zhezhuang Xu (FZU)](https://scholar.google.com/citations?hl=zh-CN&user=iZ7LQRkAAAAJ&view_op=list_works&sortby=pubdate)<br><br>
 
 ----
@@ -30,7 +30,7 @@ title: Publications
 
   
 
-- [Edge-Side Fingerprints of Service Tiering and Quota Throttling in Starlink](https://arxiv.org/abs/2603.08990)<br>Houtianfu Wang, **Hanlin Cai~~**, Haofan Dong, Ozgur B. Akan<br>Submitted to **IEEE Networking Letter**, 2026.<br>
+- [Edge-Side Fingerprints of Service Tiering and Quota Throttling in Starlink](https://arxiv.org/abs/2603.08990)<br>Houtianfu Wang, **Hanlin Cai~~**, Haofan Dong, Ozgur B. Akan<br>Submitted to **IEEE Networking Letters**, 2026.<br>
 
   
 

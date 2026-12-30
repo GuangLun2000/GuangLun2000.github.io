@@ -12,7 +12,7 @@ title: summer-res
 
 <br>下面，笔者分享了值得一读的文章，以及去年收集的超过20个学校的官方暑研项目链接，供大家参考。需要注意的是，每所学校，每个项目，每年的政策和招录指标都不尽相同。
 
-<br>如果读者希望获取最新的讯息，建议使用Google搜索: `对应学校 + Summer Reserach Internship Programme`
+<br>如果读者希望获取最新的讯息，建议使用Google搜索: `对应学校 + Summer Research Internship Programme`
 
 <br>
 
@@ -80,7 +80,7 @@ title: summer-res
   
 - ### 亚太暑研项目<br>
   
-  - [沙特 KAUST｜VSPR](https://vsrp.kaust.edu.sa/internship/search)
+  - [沙特 KAUST｜VSRP](https://vsrp.kaust.edu.sa/internship/search)
   
   - [Secure Next Generation Resilient Systems Lab  ｜SENTRY  ｜Secure Next Generation Resilient Systems Lab](https://cemse.kaust.edu.sa/sentry)
   
@@ -166,4 +166,4 @@ title: summer-res
 
 <br>欢迎付费咨询：线上腾讯会议1v1咨询，费用100元/小时，欢迎联系我。
 
-<br>![wechat](yrs.assets/wechat.png)
+<br>![wechat](web.assets/wechat.PNG)

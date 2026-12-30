@@ -17,7 +17,7 @@ owner:
   avatar: cam_logo.png   # 剑桥校徽（正方形）
   # bio: Dream big, stay positive, work hard, and enjoy the journey.
   email: hc663@cam.ac.uk
-  # cv: https://caihanlin.com/file/CV-HanlinCAI.pdf
+  cv: /cv/hanlin_cv.pdf
 
   # Social networking links are used in author-bio sidebar. Update and remove as you like.
   twitter: lancecai2002

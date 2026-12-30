@@ -16,7 +16,7 @@ title: Awards
 - Nov 2025：Honorary Mention Award in the 2025 IEEE ComSoc Student Competition
 - Jan 2024：Finalist Award of China International College Students’ Innovation Competition (Top 3%)
 - Aug 2023：Best Technology Award in the National Youth Science Innovation Project Competition (Top 1%)
-- May 2023：Finalist Award in International Mathematical Contest In Modeling (Top 1% of 20508 paper)
+- May 2023：Finalist Award in International Mathematical Contest in Modeling (Top 1% of 20508 papers)
 - Nov 2022：First Prize in China Undergraduate Mathematical Contest in Modeling (Top 1%)
 
 <br>

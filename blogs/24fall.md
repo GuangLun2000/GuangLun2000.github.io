@@ -53,11 +53,11 @@ title: 24Fall申请记录
 
 曼大今年不需要交申请费，也不要求PS文书和推荐信。非常友好，早早地发来了第一封offer🥰
 
-<br>第一专业录取：MSc Advanced Control and Systems Engineering，这个项目可以申请extended reserach，也就是多读一年做reserach（但是要交两年学费呀，不划算）
+<br>第一专业录取：MSc Advanced Control and Systems Engineering，这个项目可以申请extended research，也就是多读一年做research（但是要交两年学费呀，不划算）
 
 <br>笔者第二专业投的是：MSc Advanced Manufacturing Technology & Systems Management
 
-<br>第一个录取了之后，另一个似乎会暂停审理 `到2024年都没有给消息`。2月15日给发了拒信，因为两个项目同属于工程学院，可能commitee看到第一个offer没有响应，可能也不乐意发第二个offer。
+<br>第一个录取了之后，另一个似乎会暂停审理 `到2024年都没有给消息`。2月15日给发了拒信，因为两个项目同属于工程学院，可能committee看到第一个offer没有响应，可能也不乐意发第二个offer。
 
 <br>所以读者朋友在申请曼大的时候，最好是选择两个不同学院的项目来申。但如果本身就是当作保底校的话，就无所谓了。笔者认为overqualified有可能会直接被拒，毕竟人家也知道你大概率不会去。
 
@@ -69,7 +69,7 @@ title: 24Fall申请记录
 
 - 10.22 Submitted
 - 10.27 With department
-- 10.31 Two References Reveived
+- 10.31 Two References Received
 - 12.12 Review in progress
 - 12.15 Conditional Offer🎊
 
@@ -89,7 +89,7 @@ title: 24Fall申请记录
 
 - 11.01 Submitted
 - 11.02 Application Received
-- 11.07 Two References Reveived
+- 11.07 Two References Received
 - 02.17 Conditional Offer🎊
 
 12月25号，圣诞假期了，UCL你让我等得好苦啊😭
@@ -108,12 +108,12 @@ title: 24Fall申请记录
 
 - 11.01 Submitted
 - 11.01 Application Received
-- 11.07 One References Reveived
+- 11.07 One Reference Received
 - 12.22 Conditional Offer🎊
 
 KCL的申请系统设计得很丝滑，申请提交非常舒服
 
-<br>但要吐槽一句，120磅的申请费，国王学院，真尼玛贵！
+<br>但要吐槽一句，120镑的申请费，国王学院，真尼玛贵！
 
 <br>12月22号，冬至当天，吃到了好吃的羊肉，拿到了“王的录取”👑
 
@@ -142,14 +142,14 @@ KCL的申请系统设计得很丝滑，申请提交非常舒服
 ## University of Cambridge
 
 - 12.05 Programme: MPhil in Engineering (Research)
-  - 12.05 Two References Reveived (before due)
+  - 12.05 Two References Received (before due)
   - 12.18 Under review by department
   - 01.30 (DC) Your application is under review by the Degree Committee
   - 02.01 (DP) Decision Pending - Your application is currently under review
   - 02.09 (PAO) Review by the Postgraduate Admissions Office
   - 03.02 Conditional offer made
 - 12.27 MPhil in Industrial Systems, Manufacture, and Management (ISMM)
-  - 12.27 Two References Reveived
+  - 12.27 Two References Received
   - 01.08 Under review by department
   - 02.01 Unsuccessful
 
@@ -189,7 +189,7 @@ KCL的申请系统设计得很丝滑，申请提交非常舒服
 
 ## Overall
 
-- 【剑桥MPhil博主】海外研究型硕士申请指南，全奖博士的“最佳敲门砖”】
+- 【剑桥MPhil博主】海外研究型硕士申请指南，全奖博士的“最佳敲门砖”
   - [视频链接： https://www.bilibili.com/video/BV12juPz8EVb/](https://www.bilibili.com/video/BV12juPz8EVb/)
 
 申请哲学：好好努力，心平气和，静候佳音！一切都是最好的安排🥰

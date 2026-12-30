@@ -283,6 +283,9 @@ html{background-color:#ffffff;font-family:'LXGW WenKai','Songti SC','STSong','Si
 .article-author-top a,.article-author-bottom a,.article-author-top a:hover,.article-author-bottom a:hover{border-bottom:0 solid transparent;}
 .article-author-top img.bio-photo,.article-author-bottom img.bio-photo{-webkit-border-radius:0;-moz-border-radius:0;border-radius:0;max-width:100px;max-height:100px;width:auto;height:auto;display:block;}
 .article-author-top{display:none;}
+/* 侧栏图标统一宽度与颜色，文字左对齐 */
+.article-author-top p a i,.article-author-top p a img{display:inline-block;width:1.15em;height:auto;margin-right:0.15em;text-align:center;vertical-align:-0.12em;}
+.article-author-top p a img{opacity:0.8;}
 .article-author-bottom .bio-photo{float:left;margin-right:25px;}
 .toc{display:none;font-size:95%;-webkit-opacity:0.7;-moz-opacity:0.7;opacity:0.7;-webkit-transition:opacity 0.2s ease-in-out;-moz-transition:opacity 0.2s ease-in-out;-ms-transition:opacity 0.2s ease-in-out;-o-transition:opacity 0.2s ease-in-out;transition:opacity 0.2s ease-in-out;}.toc:hover{-webkit-opacity:1;-moz-opacity:1;opacity:1;}
 .toc header{background:#1a1a1a;}
@@ -317,6 +320,13 @@ html{background-color:#ffffff;font-family:'LXGW WenKai','Songti SC','STSong','Si
 .footer-wrap a,.footer-wrap a:active,.footer-wrap a:visited,.footer-wrap p,.footer-wrap h4,.footer-wrap h5,.footer-wrap h6{color:#bfbfbf;}
 .footer-wrap a{border-bottom:0 solid transparent;}.footer-wrap a:hover{color:#ffffff;border-bottom:0 solid transparent;}
 .footer-wrap footer{display:block;max-width:1280px;margin:0 auto;padding:0 1.5em;box-sizing:border-box;text-align:center;}
+/* 页脚两行居中：第一行版权，第二行致谢；窄屏下致谢逐条换行 */
+.footer-text p{margin:0;text-indent:0;line-height:1.8;}
+.footer-text .footer-copyright{font-size:1rem;color:#ffffff;}
+.footer-text .footer-credits{margin-top:0.25em;font-size:0.85rem;color:#9a9a9a;}
+.footer-credits span{display:block;}
+.footer-credits a,.footer-credits a:visited{color:#dedede;}.footer-credits a:hover{color:#ffffff;}
+@media only screen and (min-width:56em){.footer-credits span{display:inline-block;}.footer-credits span+span:before{content:"\00b7";margin:0 0.7em 0 0.4em;}}
 .related-articles{display:inline;float:left;width:83.33333333333334%;margin-left:8.333333333333334%;margin-right:8.333333333333334%;}.related-articles h4{font-size:21px;font-size:1.1666666666666667rem;margin-bottom:1.4142857142857141rem;text-transform:uppercase;margin-bottom:0;}
 .related-articles li{margin-bottom:0;color:#ffffff;}
 .footer-icons li{display:inline-block;padding-right:5px;}.footer-icons li a{font-size:24px;font-size:1.3333333333333333rem;margin-bottom:1.2375rem;color:#9a9a9a;-webkit-transition:0.4s linear;-moz-transition:0.4s linear;-ms-transition:0.4s linear;-o-transition:0.4s linear;transition:0.4s linear;}.footer-icons li a:hover{text-decoration:none;border-bottom:none;}.footer-icons li a:hover .icon-twitter,.footer-icons li a:hover .icon-twitter-sign{color:#2aa9df;}
@@ -325,7 +335,6 @@ html{background-color:#ffffff;font-family:'LXGW WenKai','Songti SC','STSong','Si
 .footer-icons li a:hover .icon-google-plus,.footer-icons li a:hover .icon-google-plus-sign{color:#b63324;}
 .footer-icons li a:hover .icon-lastfm,.footer-icons li a:hover .icon-lastfm-sign{color:#d80049;}
 .footer-icons li a:hover .icon-github{color:#4183c4;}
-.chrome-frame{background:#000;margin:0 0 2em 0;padding:10px;text-align:center;color:#ffffff;}.chrome-frame a{color:#ffffff;border-bottom:1px dotted #ffffff;text-decoration:none;}.chrome-frame a:hover{border-bottom:1px solid #ffffff;}
 .mfp-bg{top:0;left:0;width:100%;height:100%;z-index:502;overflow:hidden;position:fixed;background:#0b0b0b;opacity:0.8;filter:alpha(opacity=80);}
 .mfp-wrap{top:0;left:0;width:100%;height:100%;z-index:503;position:fixed;outline:none !important;-webkit-backface-visibility:hidden;}
 .mfp-container{text-align:center;position:absolute;width:100%;height:100%;left:0;top:0;padding:0 8px;-webkit-box-sizing:border-box;-moz-box-sizing:border-box;box-sizing:border-box;}
