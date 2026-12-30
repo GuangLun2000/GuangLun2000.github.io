@@ -55,8 +55,8 @@ links:
     url: /services/
   - title: Awards
     url: /awards/
-  - title: Hobbies
-    url: /hobbies/
+  # - title: Hobbies      # Hidden from the nav; page still lives at /hobbies/
+    # url: /hobbies/
   - title: Blogs
     url: /blogs/
   - title: 中文

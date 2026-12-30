@@ -4,9 +4,9 @@ layout: page
 
 ## About Me
 
-<img src="{{ "/caihanlin.jpg" | relative_url }}" class="floatpic" alt="Hanlin Cai">
+<img src="{{ "/images/caihanlin-portrait.jpg" | relative_url }}" class="floatpic" alt="Hanlin Cai">
 
-<br>Here is **Hanlin Cai** (Lance, 蔡汉霖). I am the founder of the [Cambridge AI for Wellbeing Soceity](https://ai4wellbeing.github.io/).
+<br>Here is **Hanlin Cai** (Lance, 蔡汉霖). I am the founder of the [Cambridge AI for Wellbeing Society](https://ai4wellbeing.github.io/).
 
 <br>I am a 2nd-year PhD student at the [Centre for neXt Communications](https://oba.eco/people/) at the **University of Cambridge**, where I am fortunate to be advised by [Ozgur B. Akan](https://oba.eco/) and [Jon Crowcroft](https://www.cst.cam.ac.uk/people/jac22). I also work closely with [Falko Dressler](https://www.tkn.tu-berlin.de/team/dressler/) and [Kai Li](https://sites.google.com/site/lukasunsw/Home). My research is supported by the [Cambridge Trust](https://www.cambridgetrust.org/), [China Scholarship Council](https://www.student-funding.cam.ac.uk/fund/csc-cambridge-scholarship-2024) and [Wolfson College](https://www.wolfson.cam.ac.uk/).
 

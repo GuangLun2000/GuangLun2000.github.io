@@ -6,7 +6,7 @@ title: 蔡汉霖的个人主页
 
 ## 关于我
 
-<img src="{{ "/caihanlin.jpg" | relative_url }}" class="floatpic" alt="蔡汉霖">
+<img src="{{ "/images/caihanlin-portrait.jpg" | relative_url }}" class="floatpic" alt="蔡汉霖">
 
 <br>感谢您的阅读。我是**蔡汉霖**，福建泉州人。中国国家公派学者。
 
