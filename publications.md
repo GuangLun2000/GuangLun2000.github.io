@@ -11,7 +11,7 @@ title: Publications
 *The individuals listed below have profoundly shaped my research and personal development. Their invaluable contributions and guidance have greatly enriched all the work presented here.*
 
 - **Edge AI:** [Falko Dressler (TU Berlin)](https://www.tkn.tu-berlin.de/team/dressler/), [Wei Ni (UNSW)](https://scholar.google.com/citations?user=GMS201gAAAAJ&hl=en), [Kai Li (CMU)](https://sites.google.com/site/lukasunsw/), [Yichen Li (HUST)](https://yichenli-hust.github.io/)
-- **Satellite Inteligence:** [Ozgur B. Akan (Cam)](https://oba.eco/), [Haofan Dong (Cam)](https://scholar.google.com/citations?user=tuhdAK0AAAAJ&hl=zh-CN), [Houtianfu Wang (Cam)](https://ioe.eng.cam.ac.uk/staff/houtianfu-wang)
+- **Satellite Intelligence:** [Ozgur B. Akan (Cam)](https://oba.eco/), [Haofan Dong (Cam)](https://scholar.google.com/citations?user=tuhdAK0AAAAJ&hl=zh-CN), [Houtianfu Wang (Cam)](https://ioe.eng.cam.ac.uk/staff/houtianfu-wang)
 - **Mobile Networks:** [Jon Crowcroft (Cam)](https://www.cl.cam.ac.uk/~jac22/), [Junfei Zhan (UPenn)](https://junfei-z.github.io/), [Zhezhuang Xu (FZU)](https://scholar.google.com/citations?hl=zh-CN&user=iZ7LQRkAAAAJ&view_op=list_works&sortby=pubdate)<br><br>
 
 ----
@@ -26,11 +26,11 @@ title: Publications
 
   
 
-- ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks<br>Junfei Zhan, **Hanlin Cai**, Tengjiao He, Ozgur B. Akan<br>Submitted to **IEEE Transactions on Mobile Computing**, 2026.<br>
+- [ORBIT: Online Robust Battery-Aware Scheduling for Collaborative VLM Inference over Solar-Powered LEO Satellite Networks](https://arxiv.org/abs/2612.13674)<br>Junfei Zhan, **Hanlin Cai**, Tengjiao He, Ozgur B. Akan<br>Submitted to **IEEE Transactions on Mobile Computing**, 2026.<br>
 
   
 
-- [Edge-Side Fingerprints of Service Tiering and Quota Throttling in Starlink](https://arxiv.org/abs/2603.08990)<br>Houtianfu Wang, **Hanlin Cai~~**, Haofan Dong, Ozgur B. Akan<br>Submitted to **IEEE Networking Letter**, 2026.<br>
+- [Edge-Side Fingerprints of Service Tiering and Quota Throttling in Starlink](https://arxiv.org/abs/2603.08990)<br>Houtianfu Wang, **Hanlin Cai~~**, Haofan Dong, Ozgur B. Akan<br>Submitted to **IEEE Networking Letters**, 2026.<br>
 
   
 
@@ -57,6 +57,14 @@ title: Publications
 ---
 
 ## Conference Paper
+
+- Releasable Is Not Transferable: Certified Release and Transport of Federated Agent Skills<br>Qiyu Qin, Jieming Zheng, Xiuying Wang, **Hanlin Cai**, Bo Liu, Yichen Li, Ozgur B. Akan<br>Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027), **Oral**.<br>Montréal, Canada. February, 2027.<br>
+
+  
+
+- Occupancy-Budgeted Wasserstein Robust MDPs: Exact Scalar Duality and Global Branch-and-Bound Solution<br>Longyan Tan, Guangya Hao, Yunbo Long, Zibo Zhang, **Hanlin Cai**, Xinyang Peng, Yiting Duan<br>Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence (AAAI 2027), **Oral**.<br>Montréal, Canada. February, 2027.<br>
+
+  
 
 - Utility-Driven Clustered Federated Learning via Class-wise Interaction Attribution<br>Zhongxu Wang, Yichen Li, Haozhao Wang, **Hanlin Cai**, Qi Chen, Ruixuan Li, Ozgur B. Akan<br>Advances in Neural Information Processing Systems (NeurIPS).<br>Sydney, Australia. December, 2026.<br>
 
@@ -86,13 +94,13 @@ title: Publications
 
 ## Degree Thesis
 
-- [Towards Resilient and Trustworthy Internet of Agents]({{ site.url }}/mypaper/thesis/PhD_FYR.pdf)<br>**Hanlin Cai** (Advisor: Ozgur B. Akan).<br>PhD First Year Report, 2026<br>Examiners: [Jon Crowcroft](https://en.wikipedia.org/wiki/Jon_Crowcroft) and [Hannah Joyce](https://elec.eng.cam.ac.uk/team/prof-hannah-joyce/).
+- Towards Resilient and Trustworthy Internet of Agents<br>**Hanlin Cai** (Advisor: Ozgur B. Akan).<br>PhD First Year Report, 2026<br>Examiners: [Jon Crowcroft](https://en.wikipedia.org/wiki/Jon_Crowcroft) and [Hannah Joyce](https://elec.eng.cam.ac.uk/team/prof-hannah-joyce/).
 
-- [Semantic Communication for the Internet of Everything: From Molecular to Space Networks]({{ site.url }}/mypaper/thesis/MPhil_thesis.pdf)<br>**Hanlin Cai** (Advisor: Ozgur B. Akan).<br>MPhil Thesis (awarded the Highest Distinction), 2025<br>Examiners: [Sasitharan Balasubramaniam](https://computing.unl.edu/person/sasitharan-balasubramaniam/) and [Qixiang Cheng](https://www.eng.cam.ac.uk/profiles/qc223).<br>
+- Semantic Communication for the Internet of Everything: From Molecular to Space Networks<br>**Hanlin Cai** (Advisor: Ozgur B. Akan).<br>MPhil Thesis (awarded the Highest Distinction), 2025<br>Examiners: [Sasitharan Balasubramaniam](https://computing.unl.edu/person/sasitharan-balasubramaniam/) and [Qixiang Cheng](https://www.eng.cam.ac.uk/profiles/qc223).<br>
 
-- [Hybrid Detection Mechanism for Spoofing Attacks in Bluetooth Low Energy Networks]({{ site.url }}/mypaper/thesis/UG-thesis.pdf)<br>**Hanlin Cai** (Advisor: Zhezhuang Xu).<br>**Best Bachelor Thesis Award** (top 1/272, the highest score of year 2024).<br>
+- Hybrid Detection Mechanism for Spoofing Attacks in Bluetooth Low Energy Networks<br>**Hanlin Cai** (Advisor: Zhezhuang Xu).<br>**Best Bachelor Thesis Award** (top 1/272, the highest score of year 2024).<br>
 
-- [Industrial Inspection System based on Intelligent IoT and Bionic Quadruped Robot]({{ site.url }}/mypaper/thesis/IP-report.pdf)<br>**Hanlin Cai** (Advisor: Yuxiong Xia).<br>Industrial Placement Report at China Huading Tech (Third-year industrial progrom).<br>
+- Industrial Inspection System based on Intelligent IoT and Bionic Quadruped Robot<br>**Hanlin Cai** (Advisor: Yuxiong Xia).<br>Industrial Placement Report at China Huading Tech (Third-year industrial program).<br>
 
   <br>
 

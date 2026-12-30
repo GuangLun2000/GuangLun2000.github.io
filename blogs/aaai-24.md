@@ -52,7 +52,7 @@ AAAI-UC提供差旅费和住宿费的全奖，预计住在Pinnacle Hotel Harbour
 <center>
 <img src="/blogs/aaai-24.assets/image-20240103220603425.png">
 </center>
-<br>0127开始订航班，决定2月19号从厦门高崎机场出发，途径香港中转，然后再飞温哥华。2月28号返程，香港中转后飞回福州长乐机场，然后就直接回学校了。
+<br>0127开始订航班，决定2月19号从厦门高崎机场出发，途经香港中转，然后再飞温哥华。2月28号返程，香港中转后飞回福州长乐机场，然后就直接回学校了。
 
 <br>机票找中介买的，似乎会比各大app便宜，下面的双程买了9250（含税）
 
@@ -78,7 +78,7 @@ AAAI-UC提供差旅费和住宿费的全奖，预计住在Pinnacle Hotel Harbour
 
 <br>![3_2](aaai-24.assets/3_2.jpg)
 
-<br>![1](aaai-24.assets/1.PNG)
+<br>![1](aaai-24.assets/1.jpg)
 
 <br>![4](aaai-24.assets/4.JPG)
 

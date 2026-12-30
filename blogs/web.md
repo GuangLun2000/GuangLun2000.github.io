@@ -59,7 +59,7 @@ title: web
 - **关键步骤：**点击右上角的`Fork`，进入配置界面
 - Repository name配置为：`[你的用户名].github.io`
 - **注意：**配置用户名和仓库名需要大小写一致！
-- 勾选Copy the `main` branch only（只需要复制项目主支即可）
+- 勾选Copy the `main` branch only（只需要复制项目主分支即可）
 - 最后，点击`Create fork`，完成代码仓库复制
 
 <br>![image-20230427100805390](web.assets/image-20230427100805390.png)
@@ -116,7 +116,7 @@ url: "https://your-username.github.io"  # 若绑定个人域名，则改为 http
 
 owner: 
   name: Hanlin Cai
-  avatar: hanlin.jpg (纠正: 这里是root/image目录下的图片)
+  avatar: hanlin.jpg (纠正: 这里是root/images目录下的图片)
   email: hanlin.cai@ieee.org
   github: GuangLun2000（只需要输入用户名即可）
   linkedin: hanlin-cai-07b53b23b（只需要ID即可）
@@ -140,7 +140,7 @@ links:
 
 <br>到这里，笔者要引入Jekyll静态站点的第一条哲学了：**一切都是有备而来**。
 
-<br>这也是Jekyll得到轻量化的原因——**不需要后期调用，只关注前期配置**。因此，每一个页面中的文字、图片、链接，都需要提前配置完成，方便后期显示。
+<br>这也是Jekyll得以轻量化的原因——**不需要后期调用，只关注前期配置**。因此，每一个页面中的文字、图片、链接，都需要提前配置完成，方便后期显示。
 
 <br>下面，笔者将展示一张二次元图片，并解释如何配置该图片：
 
@@ -158,7 +158,7 @@ links:
 
 ### (5) 文件链接配置
 
-现在，聪明的你可能又发现了，在笔者的站点中，点击[Here is my Resume](/file/CV-HanlinCAI.pdf)，就可以访问笔者的个人简历。也就是说，你只需要甩给别人一个链接，就可以实时访问你的最新简历，而不用重复发送最新版简历，这真是太方便了！
+现在，聪明的你可能又发现了，在笔者的站点中，点击[Here is my Resume](/cv/hanlin_cv.pdf)，就可以访问笔者的个人简历。也就是说，你只需要甩给别人一个链接，就可以实时访问你的最新简历，而不用重复发送最新版简历，这真是太方便了！
 
 <br>于是，笔者要引入Jekyll静态站点的第二条哲学了：**二次元站点世界，是由链接构成的**。
 
@@ -182,7 +182,7 @@ links:
 
 <br>![image-20230427110918118](web.assets/image-20230427110918118.png)
 
-<br>比如，在笔者站点中的`project.md`, `publications.md`等页面中，都有需要超链接地址，可以直接访问`mypaper`文件夹下的PDF文件，用根路径即可实现，下面是配置方法：
+<br>比如，在笔者站点中的`project.md`, `publications.md`等页面中，都有需要超链接的地址，可以直接访问`mypaper`文件夹下的PDF文件，用根路径即可实现，下面是配置方法：
 
 ```markdown
 [Here is my Resume](/file/Resume-HanlinCAI.pdf)
@@ -206,7 +206,7 @@ links:
 
 **第二，不要畏惧写代码这件事**。我知道读者朋友可能是[工科生](https://lizhuo-1994.github.io/)、[社科生](http://www.tanggengyan.com/)，甚至是[医学生](https://miaxlr.github.io/)，抑或是[老师/教授](https://yangy09.github.io/)。
 
-<br>我的建议是，永远不要停止学习，不要停止写代码。未来的世界将会有80%以上的研究者依赖于程序的能量，我们都见识过chatGPT的厉害了。所以，无论是`python`, `java`, `R`, `html`，抑或是`LaTeX`，趁早学会它们，都将在未来受益良多！
+<br>我的建议是，永远不要停止学习，不要停止写代码。未来的世界将会有80%以上的研究者依赖于程序的能量，我们都见识过ChatGPT的厉害了。所以，无论是`python`, `java`, `R`, `html`，抑或是`LaTeX`，趁早学会它们，都将在未来受益良多！
 
 <br>基于此，笔者也在这里埋下一个小小的伏笔：下面这张图片中，展示了`fork`本仓库，但没有修改其中代码文件的站点。请读者朋友尝试着找到原因——到底是哪个文件里的哪串代码，让我可以知道这些站点没有修改文件，并获取他们的访客数据呢？
 
@@ -233,7 +233,7 @@ links:
 <br>与此同时，如果你有任何的**建议/意见**，或者**用得不爽的地方**：
 
 - 欢迎你在[Github Issues](https://github.com/GuangLun2000/GuangLun2000.github.io/issues)中提出意见，并附上建议方案
-- 或者在[Github Discussions](https://github.com/GuangLun2000/GuangLun2000.github.io/discussions)进行谈论，欢迎你提出任何看法
+- 或者在[Github Discussions](https://github.com/GuangLun2000/GuangLun2000.github.io/discussions)进行讨论，欢迎你提出任何看法
 - 我们将为你找到尽可能好的解决方案，感谢你的支持
 
 **谢谢你看到这里，祝学业顺利，早日毕业。我们后会有期！**
